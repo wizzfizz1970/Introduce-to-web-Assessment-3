@@ -1,0 +1,327 @@
+<!doctype html>
+
+<!-- =========================================================
+     HTML DOCUMENT
+     Page: Web Skills
+     Website: Yurrawa Health Connect
+     Author: Kevin Brown
+     Date: April 2026
+
+     PURPOSE:
+     This page highlights Kevin Brown’s technical web
+     development skills, programming knowledge, and
+     digital design capabilities.
+
+     FEATURES:
+     - Responsive navigation system
+     - Semantic HTML5 layout
+     - Technical skills section
+     - Mobile-friendly design
+     - External CSS styling
+     - Accessible structure
+========================================================= -->
+
+<html lang="en">
+  <!-- =======================================================
+       HEAD SECTION
+       Metadata, SEO information, and stylesheet links
+  ======================================================== -->
+  <head>
+    <!-- CHARACTER ENCODING -->
+    <meta charset="UTF-8">
+
+    <!-- RESPONSIVE MOBILE VIEWPORT -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- =====================================================
+         PAGE TITLE
+         Displayed in browser tab
+    ====================================================== -->
+    <title>Yurrawa – Portfolio of Kevin Brown</title>
+
+    <!-- =====================================================
+         SEARCH ENGINE META TAGS
+    ====================================================== -->
+
+    <!-- PAGE DESCRIPTION -->
+    <meta
+      name="description"
+      content="Yurrawa is the personal portfolio of Kevin Brown, showcasing web development, design, and digital projects."
+    >
+
+    <!-- PAGE KEYWORDS -->
+    <meta
+      name="keywords"
+      content="Yurrawa, Kevin Brown, portfolio, web development, HTML, CSS, design"
+    >
+
+    <!-- =====================================================
+         OPEN GRAPH META TAGS
+         Used for social media sharing previews
+    ====================================================== -->
+
+    <!-- OPEN GRAPH TITLE -->
+    <meta property="og:title" content="Yurrawa – Portfolio of Kevin Brown">
+
+    <!-- OPEN GRAPH DESCRIPTION -->
+    <meta
+      property="og:description"
+      content="Explore Yurrawa, a curated collection of Kevin Brown’s web and design work."
+    >
+
+    <!-- OPEN GRAPH CONTENT TYPE -->
+    <meta property="og:type" content="website">
+
+    <!-- =====================================================
+         EXTERNAL STYLESHEET
+         Controls all visual styling
+    ====================================================== -->
+    <link rel="stylesheet" href="CSS/portfolio.css">
+  </head>
+
+  <!-- =======================================================
+       BODY SECTION
+       Visible webpage content begins here
+  ======================================================== -->
+  <body>
+    <!-- =====================================================
+         HEADER / NAVIGATION
+         Contains logo and menu systems
+    ====================================================== -->
+    <header class="container-header">
+      <!-- HEADER INNER CONTAINER -->
+      <div class="header-inner">
+        <!-- =================================================
+             WEBSITE LOGO / BRANDING
+        ================================================== -->
+        <div class="logo">
+          <!-- WEBSITE LOGO IMAGE -->
+          <img
+            src="images/logo.png"
+            alt="Yurrawa Health Logo"
+            class="site-logo"
+          >
+
+          <!-- WEBSITE TITLE -->
+          <span class="site-title"> Yurrawa Health Connect </span>
+        </div>
+
+        <!-- =================================================
+             MOBILE MENU TOGGLE
+             Used for responsive navigation
+        ================================================== -->
+        <input type="checkbox" id="menu-toggle">
+
+        <!-- HAMBURGER MENU ICON -->
+        <label for="menu-toggle" class="hamburger"> ☰ </label>
+
+        <!-- =================================================
+             DESKTOP NAVIGATION
+        ================================================== -->
+        <nav class="nav-links">
+          <!-- DROPDOWN MENU -->
+          <div class="dropdown">
+            <!-- HOME LINK -->
+            <a href="index.html" class="nav-link"> Home </a>
+
+            <!-- DROPDOWN SECTION LINKS -->
+            <ul class="dropdown-menu">
+              <!-- HERO LINK -->
+              <li><a href="#hero">Hero</a></li>
+
+              <!-- TEAM LINK -->
+              <li><a href="#portrait">Team</a></li>
+
+              <!-- INSIGHTS LINK -->
+              <li><a href="#insights">Insights</a></li>
+
+              <!-- IMPACT LINK -->
+              <li><a href="#impact">Impact</a></li>
+
+              <!-- SERVICES LINK -->
+              <li><a href="#services">Services</a></li>
+
+              <!-- COMMUNITY LINK -->
+              <li><a href="#community">Community</a></li>
+
+              <!-- LOCATION LINK -->
+              <li><a href="#location">Location</a></li>
+            </ul>
+          </div>
+
+          <!-- ABOUT PAGE LINK -->
+          <a href="kb_A3_about.html" class="nav-link"> About </a>
+
+          <!-- RESUME PAGE LINK -->
+          <a href="kb_A3_resume.html" class="nav-link"> Resume </a>
+
+          <!-- WEB SKILLS PAGE LINK -->
+          <a href="kb_A3_web_skills.html" class="nav-link"> Web Skills </a>
+        </nav>
+
+        <!-- =================================================
+             MOBILE NAVIGATION MENU
+             Visible on smaller screens
+        ================================================== -->
+        <div class="mobile-menu">
+          <!-- CLOSE BUTTON -->
+          <label for="menu-toggle" class="close-btn"> ✕ </label>
+
+          <!-- MOBILE HOME MENU -->
+          <div class="menu-item">
+            <!-- MOBILE HOME LINK -->
+            <a href="index.html" class="menu-link"> Home </a>
+
+            <!-- MOBILE SUBMENU -->
+            <div class="submenu">
+              <!-- HERO LINK -->
+              <a href="index.html#hero">Hero</a>
+
+              <!-- TEAM LINK -->
+              <a href="index.html#portrait">Team</a>
+
+              <!-- INSIGHTS LINK -->
+              <a href="index.html#insights">Insights</a>
+
+              <!-- IMPACT LINK -->
+              <a href="index.html#impact">Impact</a>
+
+              <!-- SERVICES LINK -->
+              <a href="index.html#services">Services</a>
+
+              <!-- COMMUNITY LINK -->
+              <a href="index.html#community">Community</a>
+
+              <!-- LOCATION LINK -->
+              <a href="index.html#location">Location</a>
+            </div>
+          </div>
+
+          <!-- MOBILE ABOUT LINK -->
+          <a href="kb_A3_about.html" class="menu-link"> About </a>
+
+          <!-- MOBILE RESUME LINK -->
+          <a href="kb_A3_resume.html" class="menu-link"> Resume </a>
+
+          <!-- MOBILE WEB SKILLS LINK -->
+          <a href="kb_A3_web_skills.html" class="menu-link"> Web Skills </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =====================================================
+         MAIN CONTENT AREA
+         Contains web skills information
+    ====================================================== -->
+    <main class="web-page">
+      <!-- ===================================================
+           PAGE HEADER
+      ==================================================== -->
+      <header class="web-header">
+        <!-- PAGE TITLE -->
+        <h1>Web Skills</h1>
+      </header>
+
+      <!-- ===================================================
+           TECHNICAL SKILLS SECTION
+           Lists web and programming abilities
+      ==================================================== -->
+      <section class="resume-section" aria-labelledby="skills-heading">
+        <!-- SECTION TITLE -->
+        <h2 id="skills-heading">Technical Skills</h2>
+
+        <!-- =================================================
+             TECHNICAL SKILLS LIST
+        ================================================== -->
+        <ul class="skills-list">
+          <!-- HTML5 SKILL -->
+          <li>
+            <strong>HTML5 Development</strong>
+            — Skilled in writing clean, semantic HTML5 that improves structure,
+            accessibility, and readability. Experienced in building
+            multi-section layouts, navigation systems, and well-organised
+            content blocks.
+          </li>
+
+          <!-- CSS3 SKILL -->
+          <li>
+            <strong>CSS3 Styling & Layout</strong>
+            — Proficient in modern CSS including flexbox, responsive design,
+            variables, and component-based styling. Able to create polished,
+            consistent visual themes that align with branding and assessment
+            standards.
+          </li>
+
+          <!-- ONLINE LEARNING -->
+          <li>
+            <strong>Online Web Development Courses</strong>
+            — Completed structured online training covering HTML, CSS,
+            responsive design, and best-practice coding techniques. These
+            courses strengthened my understanding of layout, typography, and
+            user-focused design.
+          </li>
+
+          <!-- SQL SKILL -->
+          <li>
+            <strong>SQL & Database Concepts</strong>
+            — Experienced with SQL queries, table structures, and relational
+            database principles. Able to design simple schemas and retrieve,
+            filter, and manage data effectively.
+          </li>
+
+          <!-- JAVA SKILL -->
+          <li>
+            <strong>Java Programming</strong>
+            — Worked with Java fundamentals including object-oriented
+            programming, logic structures, and application flow. Comfortable
+            reading, modifying, and writing structured Java code.
+          </li>
+
+          <!-- PYTHON SKILL -->
+          <li>
+            <strong>Python Programming</strong>
+            — Skilled in Python syntax, scripting, and problem-solving
+            techniques. Able to write clean, readable code for automation, data
+            handling, and general programming tasks.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- =====================================================
+         FOOTER SECTION
+         Contact details and copyright
+    ====================================================== -->
+    <footer class="site-footer">
+      <!-- FOOTER CONTACT DETAILS -->
+      <div class="footer-contact">
+        <!-- PHONE NUMBER -->
+        <span class="footer-phone">
+          Phone:
+          <a href="tel:0490853416"> 0490 853 416 </a>
+        </span>
+
+        <!-- FOOTER SEPARATOR -->
+        <span class="footer-separator">|</span>
+
+        <!-- EMAIL ADDRESS -->
+        <span class="footer-email">
+          Email:
+          <a href="mailto:brownkevin113@gmail.com"> brownkevin113@gmail.com </a>
+        </span>
+      </div>
+
+      <!-- COPYRIGHT INFORMATION -->
+      <div class="footer-copy">
+        &copy; 2026 Yurrawa Health Connect. All rights reserved. Owned and
+        developed by Kevin Brown.
+      </div>
+    </footer>
+
+    <!-- =====================================================
+         EXTERNAL JAVASCRIPT
+         Controls responsive mobile menu behaviour
+    ====================================================== -->
+    <script src="js/menu.js"></script>
+  </body>
+</html>

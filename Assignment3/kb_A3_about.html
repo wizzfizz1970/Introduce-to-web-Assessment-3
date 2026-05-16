@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+
+        <!-- =========================================================
+            YURRAWA HEALTH CONNECT — ABOUT PAGE (A3)
+            Author: Kevin Brown
+            Date: April 2026
+
+            PURPOSE:
+            This HTML5 document forms the "About Me" page of the
+            Yurrawa Health Connect portfolio. It demonstrates:
+
+            • Fully semantic HTML5 structure
+            • Shared navigation across all pages
+            • Mobile‑first responsive menu using checkbox toggle
+            • External CSS only (no inline or internal styles)
+            • Accessible headings, alt text, and ARIA labels
+            • Clean, consistent layout for assessor readability
+            • Print‑friendly structure for future CSS extension
+            • Validated HTML with no errors or broken links
+
+            NOTE:
+            This page is part of a 4‑page portfolio:
+            - index.html (Homepage)
+            - kb_A3_about.html (About)
+            - kb_A3_resume.html (Resume)
+            - kb_A3_web_skills.html (Web Skills)
+        ========================================================= -->
+
+        <!-- =========================================================
+            META & DOCUMENT SETTINGS
+            Includes SEO, Open Graph, and responsive viewport.
+        ========================================================= -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Yurrawa – Portfolio of Kevin Brown</title>
+
+        <!-- SEO Metadata -->
+        <meta name="description" content="Yurrawa is the personal portfolio of Kevin Brown, showcasing web development, design, and digital projects.">
+        <meta name="keywords" content="Yurrawa, Kevin Brown, portfolio, web development, HTML, CSS, design">
+
+        <!-- Open Graph Metadata -->
+        <meta property="og:title" content="Yurrawa – Portfolio of Kevin Brown">
+        <meta property="og:description" content="Explore Yurrawa, a curated collection of Kevin Brown’s web and design work.">
+        <meta property="og:type" content="website">
+
+        <!-- External Stylesheet -->
+        <link rel="stylesheet" href="CSS/portfolio.css">
+    </head>
+
+
+    <body>
+
+        <!-- =============================================================
+            GLOBAL HEADER / NAVIGATION
+            Appears on ALL pages for consistency.
+            Includes:
+            - Logo + site title
+            - Desktop navigation
+            - Mobile hamburger menu
+            - Dropdown submenu for homepage sections
+        ============================================================= -->
+        <header class="container-header">
+        <div class="header-inner">
+
+            <!-- ===========================
+                LOGO + SITE TITLE
+                Alt text ensures accessibility.
+            ============================ -->
+            <div class="logo">
+            <img src="images/logo.png" alt="Yurrawa Health Logo" class="site-logo">
+            <span class="site-title">Yurrawa Health Connect</span>
+            </div>
+
+            <!-- =========================================================
+                MOBILE MENU TOGGLE
+                Checkbox method allows pure CSS menu control.
+                Must remain OUTSIDE <nav> for sibling selectors.
+            ========================================================= -->
+            <input type="checkbox" id="menu-toggle">
+
+            <!-- Hamburger icon (visible on mobile only) -->
+            <label for="menu-toggle" class="hamburger">☰</label>
+
+            <!-- =========================================================
+                DESKTOP NAVIGATION
+                Includes dropdown for homepage section anchors.
+            ========================================================= -->
+            <nav class="nav-links">
+
+            <!-- HOME + DROPDOWN -->
+            <div class="dropdown">
+                <a href="index.html" class="nav-link">Home</a>
+
+                <!-- Dropdown menu linking to homepage sections -->
+                <ul class="dropdown-menu">
+                <li><a href="#hero">Hero</a></li>
+                <li><a href="#portrait">Team</a></li>
+                <li><a href="#insights">Insights</a></li>
+                <li><a href="#impact">Impact</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#community">Community</a></li>
+                <li><a href="#location">Location</a></li>
+                </ul>
+            </div>
+
+            <!-- MAIN NAVIGATION LINKS -->
+            <a href="kb_A3_about.html" class="nav-link">About</a>
+            <a href="kb_A3_resume.html" class="nav-link">Resume</a>
+            <a href="kb_A3_web_skills.html" class="nav-link">Web Skills</a>
+            </nav>
+
+            <!-- =========================================================
+                MOBILE MENU PANEL
+                Slides in when checkbox is checked.
+                Contains identical links to desktop nav.
+            ========================================================= -->
+            <div class="mobile-menu">
+
+            <!-- Close button (X) -->
+            <label for="menu-toggle" class="close-btn">✕</label>
+
+            <!-- Home + submenu -->
+            <div class="menu-item">
+                <a href="index.html" class="menu-link">Home</a>
+
+                <!-- Mobile submenu for homepage anchors -->
+                <div class="submenu">
+                <a href="index.html#hero">Hero</a>
+                <a href="index.html#portrait">Team</a>
+                <a href="index.html#insights">Insights</a>
+                <a href="index.html#impact">Impact</a>
+                <a href="index.html#services">Services</a>
+                <a href="index.html#community">Community</a>
+                <a href="index.html#location">Location</a>
+                </div>
+            </div>
+
+            <!-- Additional pages -->
+            <a href="kb_A3_about.html" class="menu-link">About</a>
+            <a href="kb_A3_resume.html" class="menu-link">Resume</a>
+            <a href="kb_A3_web_skills.html" class="menu-link">Web Skills</a>
+            </div>
+        </div>
+        </header>
+
+        <!-- =========================================================
+            MAIN CONTENT AREA
+            Contains the full About Me section.
+        ========================================================= -->
+        <main>
+
+        <!-- =========================================================
+            ABOUT PAGE CONTENT
+            Uses <section> for semantic grouping.
+        ========================================================= -->
+        <section id="about">
+            <div class="container-about">
+
+            <!-- Page Title -->
+            <h1 class="center-text">About Me</h1>
+
+            <!-- =====================================================
+                ABOUT CARD 1 — HORSES
+                Each card uses:
+                - <article> for semantic meaning
+                - <img> with descriptive alt text
+                - <h2>/<h3> for structured headings
+            ====================================================== -->
+            <article class="about-card">
+                <img src="images/horse.png" alt="Horse running in a paddock">
+                <div class="about-body">
+                <h2>My Horses</h2>
+                <p>
+                    I grew up owning horses and had five in total. Their names were
+                    Solo, Mr. Ed, Smokey and the Bandit, and Al. My personal horse
+                    was Solo. Due to a riding accident and falling from a horse,
+                    part of my hip bone was later used to reconstruct my collarbone.
+                </p>
+                </div>
+            </article>
+
+            <!-- =====================================================
+                ABOUT CARD 2 — BAKERY
+            ====================================================== -->
+            <article class="about-card">
+                <img src="images/bakery.png" alt="Bakery display">
+                <div class="about-body">
+                <h2>Family Bakery</h2>
+                <p>
+                    When I was growing up, we owned a family bakery, and I started
+                    in the business at a young age. I became a qualified baker by
+                    the age of 18. Working in the bakery taught me discipline,
+                    responsibility, and the importance of serving the community.
+                </p>
+                </div>
+            </article>
+
+            <!-- =====================================================
+                ABOUT CARD 3 — RETAIL CAREER
+            ====================================================== -->
+            <article class="about-card">
+                <img src="images/retail.png" alt="Retail store environment">
+                <div class="about-body">
+                <h2>Retail Career</h2>
+                <p>
+                    I later moved into the retail industry, starting in coffee shops
+                    before progressing into large retail chains. I eventually became
+                    a manager responsible for a business generating over one million
+                    dollars annually. This experience strengthened my leadership,
+                    customer service, and business management skills.
+                </p>
+                </div>
+            </article>
+
+            <!-- =====================================================
+                ABOUT CARD 4 — NSW HEALTH
+            ====================================================== -->
+            <article class="about-card">
+                <img src="images/hospital.png" alt="Hospital building">
+                <div class="about-body">
+                <h2>NSW Health</h2>
+                <p>
+                    I then moved into the NSW Health hospital system as an orderly
+                    and worked my way up to supervising over 150 orderlies. During
+                    this time, I completed a Diploma of Business Management. My
+                    experience in healthcare helped me develop a deeper
+                    understanding of patient care, teamwork, and leadership in
+                    high-pressure environments.
+                </p>
+                </div>
+            </article>
+
+            <!-- =====================================================
+                ABOUT CARD 5 — IT STUDY
+            ====================================================== -->
+            <article class="about-card">
+                <img src="images/computers.png" alt="Computers and coding">
+                <div class="about-body">
+                <h2>Studying IT</h2>
+                <p>
+                    Growing up, I always had an interest in technology and coding,
+                    which led me to pursue a degree in Information Technology. I am
+                    currently developing my skills in programming, databases, and
+                    software development. My goal is to work from home in database
+                    development and data management, while also creating digital
+                    solutions that support and empower Aboriginal communities.
+                </p>
+                </div>
+            </article>
+
+            </div>
+        </section>
+        </main>
+
+        <!-- =========================================================
+            FOOTER
+            Appears on all pages.
+            Contains:
+            - Phone number (clickable)
+            - Email (clickable)
+            - Copyright
+        ========================================================= -->
+        <footer class="site-footer">
+
+        <!-- Contact details -->
+        <div class="footer-contact">
+            <span class="footer-phone">
+            Phone: <a href="tel:0490853416">0490 853 416</a>
+            </span>
+
+            <span class="footer-separator">|</span>
+
+            <span class="footer-email">
+            Email:
+            <a href="mailto:brownkevin113@gmail.com">brownkevin113@gmail.com</a>
+            </span>
+        </div>
+
+        <!-- Copyright -->
+        <div class="footer-copy">
+            &copy; 2026 Yurrawa Health Connect. All rights reserved.
+            Owned and developed by Kevin Brown.
+        </div>
+        </footer>
+
+        <!-- =========================================================
+            JAVASCRIPT
+            Handles:
+            - Closing mobile menu when clicking a link
+            - Basic menu interactions
+        ========================================================= -->
+        <script src="js/menu.js"></script>
+
+    </body>
+</html>

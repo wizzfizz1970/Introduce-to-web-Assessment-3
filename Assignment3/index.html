@@ -1,0 +1,656 @@
+<!doctype html>
+<!-- =========================================================
+     HTML YURRAWA HEALTH CONNECT
+     Created by: Kevin Brown
+     Date: April 2026
+     Description:
+     This HTML5 document is for the Yurrawa Health Connect portfolio.
+     It demonstrates:
+
+     - Four fully structured HTML5 pages (index, resume, about, web skills)
+     - Identical navigation bar on every page
+     - Logo and favicon included site‑wide
+     - Homepage footer with contact details and © notice
+     - Resume page containing a 4×3+ table
+     - Clean structure using headings, text, lists, and images
+     - External CSS only (no inline or internal CSS)
+     - Print‑friendly behaviour
+     - Fully validated HTML with no broken links
+========================================================= -->
+
+<html lang="en">
+
+  <ul class="dropdown-menu">
+            <li><a href="#hero">Hero</a></li>
+            <li><a href="#portrait">Team</a></li>
+            <li><a href="#insights">Insights</a></li>
+            <li><a href="#impact">Impact</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#community">Community</a></li>
+            <li><a href="#location">Location</a></li>
+          </ul>
+        </div>
+  <head>
+    <!-- BASIC META -->
+    <meta charset="UTF-8">
+    <title>Yurrawa Health Connect | Home</title>
+    <!-- SEO Metadata -->
+    <meta name="description"
+      content="Yurrawa is the personal portfolio of Kevin Brown, showcasing web development, design, and digital projects.">
+    <meta name="keywords" content="Yurrawa, Kevin Brown, portfolio, web development, HTML, CSS, design">
+
+    <!-- Open Graph Metadata -->
+    <meta property="og:title" content="Yurrawa – Portfolio of Kevin Brown">
+    <meta property="og:description" content="Explore Yurrawa, a curated collection of Kevin Brown’s web and design work.">
+    <meta property="og:type" content="website">
+
+    <!-- EXTERNAL STYLESHEET -->
+
+    <link rel="stylesheet" href="CSS/portfolio.css">
+  </head>
+
+  <body>
+    <!-- =============================================================
+              HEADER / NAVIGATION BAR
+              - Contains logo, site title, desktop nav, mobile nav
+              - Uses checkbox toggle for mobile menu (CSS-only)
+          ============================================================= -->
+    <header class="container-header">
+      <div class="header-inner">
+        <!-- LOGO + SITE TITLE -->
+        <div class="logo">
+          <img src="images/logo.png" alt="Yurrawa Health Logo" class="site-logo">
+          <span class="site-title">Yurrawa Health Connect</span>
+        </div>
+
+        <!-- MOBILE MENU TOGGLE (checkbox hack) -->
+        <!-- Must remain outside <nav> for sibling selectors to work -->
+        <input type="checkbox" id="menu-toggle">
+
+        <!-- HAMBURGER ICON (mobile only) -->
+        <label for="menu-toggle" class="hamburger">☰</label>
+
+        <!-- =========================================================
+                  DESKTOP NAVIGATION
+                  - Visible on large screens
+                  - Includes dropdown for homepage sections
+              ========================================================= -->
+        <nav class="nav-links">
+          <div class="dropdown">
+            <a href="index.html" class="nav-link">Home</a>
+
+            <!-- DROPDOWN MENU (desktop only) -->
+          
+          <!-- TOP‑LEVEL NAV LINKS -->
+          <a href="kb_A3_about.html" class="nav-link">About</a>
+          <a href="kb_A3_resume.html" class="nav-link">Resume</a>
+          <a href="kb_A3_web_skills.html" class="nav-link">Web Skills</a>
+        </nav>
+
+        <!-- =========================================================
+                  MOBILE MENU PANEL
+                  - Slides in when checkbox is checked
+                  - Contains full navigation structure
+              ========================================================= -->
+        <div class="mobile-menu">
+          <!-- CLOSE BUTTON -->
+          <label for="menu-toggle" class="close-btn">✕</label>
+
+          <!-- HOME + SUBMENU -->
+          <div class="menu-item">
+            <a href="index.html" class="menu-link">Home</a>
+
+            <!-- MOBILE SUBMENU LINKS -->
+            <div class="submenu">
+              <a href="#hero">Hero</a>
+              <a href="#portrait">Team</a>
+              <a href="#insights">Insights</a>
+              <a href="#impact">Impact</a>
+              <a href="#services">Services</a>
+              <a href="#community">Community</a>
+              <a href="#location">Location</a>
+            </div>
+          </div>
+
+          <!-- MOBILE TOP‑LEVEL LINKS -->
+          <a href="kb_A3_about.html" class="menu-link">About</a>
+          <a href="kb_A3_resume.html" class="menu-link">Resume</a>
+          <a href="kb_A3_web_skills.html" class="menu-link">Web Skills</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- =========================================================
+                MAIN CONTENT
+                - Contains homepage hero banner and services section
+                - All content structured using semantic HTML5
+      ========================================================= -->
+    <main>
+      <!-- =====================================================
+              HERO SECTION
+              - Introductory banner for the homepage
+              - Includes headline, supporting text, and video link
+          ===================================================== -->
+      <section id="hero">
+        <div class="hero-content container">
+          <!-- HERO TEXT BLOCK -->
+          <div class="hero-text">
+            <h1>
+              Empowering Aboriginal Communities<br>
+              Through Better Health Connections
+            </h1>
+
+            <p>
+              Join us in bridging the gap for a healthier future where cultural
+              heritage and modern medicine unite to strengthen our community's
+              wellbeing. Please see the video link for
+              <a class="video-link" href="https://www.youtube.com/watch?v=BR6MsBRLxeQ" target="_blank"
+                rel="noopener noreferrer">
+                <span class="highlight-word">Welcome to Country.</span>
+              </a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================
+              SERVICES SECTION
+              - Displays six service cards in a responsive grid
+              - Each card includes icon, heading, link, and description
+          ===================================================== -->
+      <section id="services" class="services-section">
+        <!-- SECTION HEADING -->
+        <h2 class="services-title">Our Services</h2>
+
+        <!-- SERVICES GRID WRAPPER -->
+        <div class="services-grid">
+          <!-- =================================================
+                  SERVICE CARD 01 — PRIMARY HEALTHCARE
+              ================================================= -->
+          <div class="service-card">
+            <div class="service-icon">
+              <img src="images/icon-1.png" alt="Primary Healthcare Icon">
+            </div>
+
+            <h3>
+              <a href="https://atsichsbrisbane.org.au/" target="_blank" rel="noopener noreferrer">
+                Primary Healthcare
+              </a>
+            </h3>
+
+            <p>
+              We provide medical checkups and chronic condition support through
+              culturally informed, community‑focused healthcare services.
+            </p>
+          </div>
+
+          <!-- =================================================
+                  SERVICE CARD 02 — MENTAL HEALTH SUPPORT
+              ================================================= -->
+          <div class="service-card">
+            <div class="service-icon">
+              <img src="images/icon-2.png" alt="Mental Health Support Icon">
+            </div>
+
+            <h3>
+              <a href="http://www.aboriginalcounsellingservices.com.au/" target="_blank" rel="noopener noreferrer">
+                Mental Health Support
+              </a>
+            </h3>
+
+            <p>
+              Our team offers counselling and wellbeing support combining
+              cultural knowledge with modern therapeutic care approaches.
+            </p>
+          </div>
+
+          <!-- =================================================
+                  SERVICE CARD 03 — MATERNAL HEALTH PROGRAMS
+              ================================================= -->
+          <div class="service-card">
+            <div class="service-icon">
+              <img src="images/icon-3.png" alt="Maternal Health Programs Icon">
+            </div>
+
+            <h3>
+              <a href="https://www.health.vic.gov.au/maternal-child-health/aboriginal-maternal-and-child-health-aboriginal-led-mch-services"
+                target="_blank" rel="noopener noreferrer">
+                Maternal Health Programs
+              </a>
+            </h3>
+
+            <p>
+              We support mothers and babies with medical guidance and cultural
+              practices strengthening healthy family journeys.
+            </p>
+          </div>
+
+          <!-- =================================================
+                  SERVICE CARD 04 — ELDERLY CARE & SUPPORT
+              ================================================= -->
+          <div class="service-card">
+            <div class="service-icon">
+              <img src="images/icon-4.png" alt="Elderly Care and Support Icon">
+            </div>
+
+            <h3>
+              <a href="https://www.health.gov.au/topics/aboriginal-and-torres-strait-islander-health/aged-care/support"
+                target="_blank" rel="noopener noreferrer">
+                Elderly Care and Support
+              </a>
+            </h3>
+
+            <p>
+              We deliver respectful assistance for Elders, ensuring dignified
+              care, medical support, and strong community connection.
+            </p>
+          </div>
+
+          <!-- =================================================
+                  SERVICE CARD 05 — COMMUNITY HEALTH EDUCATION
+              ================================================= -->
+          <div class="service-card">
+            <div class="service-icon">
+              <img src="images/icon-5.png" alt="Community Health Education Icon">
+            </div>
+
+            <h3>
+              <a href="https://www.health.gov.au/topics/aboriginal-and-torres-strait-islander-health/health-education"
+                target="_blank" rel="noopener noreferrer">
+                Community Health Education
+              </a>
+            </h3>
+
+            <p>
+              We run workshops and on‑Country learning that teach nutrition,
+              prevention, cultural wellbeing, and healthy living.
+            </p>
+          </div>
+
+          <!-- =================================================
+                  SERVICE CARD 06 — YOUTH WELLNESS & DEVELOPMENT
+              ================================================= -->
+          <div class="service-card">
+            <div class="service-icon">
+              <img src="images/icon-6.png" alt="Youth Wellness and Development Icon">
+            </div>
+
+            <h3>
+              <a href="https://www.headspace.org.au/your-journey/aboriginal-and-torres-strait-islander-young-people/"
+                target="_blank" rel="noopener noreferrer">
+                Youth Wellness & Development
+              </a>
+            </h3>
+
+            <p>
+              Our youth programs provide mentoring, safe spaces, and cultural
+              activities building confidence, resilience, and identity.
+            </p>
+          </div>
+        </div>
+        <!-- end .services-grid -->
+      </section>
+
+      <section id="portrait">
+        <div class="portrait-container">
+          <div class="portrait-content">
+            <img src="images/portrait-ceo.png" alt="Community health leader representing Yurrawa Health Connect"
+              class="portrait-image">
+            <div class="portrait-body">
+              <h2>Healing Community Together</h2>
+              <p>
+                Yurrawa Health Connect is dedicated to providing comprehensive,
+                culturally appropriate healthcare services. Led by Kevin Brown,
+                we focus on closing the gap by offering medical support and
+                mental health advocacy, along with community outreach programs
+                designed specifically for Aboriginal people, ensuring every
+                individual receives the respect and quality care they truly
+                deserve. Learn more about
+                <a href="#services">our services</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- =========================================================
+          IMPACT SECTION
+          - Displays six interactive flip cards
+          - Each card has a front (title + logo) and back (bullet list)
+          - Highlights key community benefits and health initiatives
+          ========================================================= -->
+      <section id="impact">
+        <!-- SECTION HEADING -->
+        <h2 id="impact-heading">Our Impact</h2>
+
+        <!-- IMPACT GRID WRAPPER -->
+        <div class="impact-grid">
+          <!-- =====================================================
+                  IMPACT CARD 1 — CULTURALLY SAFE MEDICAL CARE
+              ===================================================== -->
+          <div class="impact-card">
+            <div class="impact-card-inner">
+              <!-- FRONT FACE -->
+              <div class="impact-card-front">
+                <img src="images/logo.png" alt="Logo" class="impact-logo">
+                <h3>Culturally Safe Medical Care</h3>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="impact-card-back">
+                <ul class="impact-list">
+                  <li>Respectful care always</li>
+                  <li>Indigenous‑led guidance</li>
+                  <li>Safe healing spaces</li>
+                  <li>Culturally aware staff</li>
+                  <li>Trust‑first approach</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================================
+                  IMPACT CARD 2 — COMMUNITY LED HEALTH INITIATIVES
+              ===================================================== -->
+          <div class="impact-card">
+            <div class="impact-card-inner">
+              <!-- FRONT FACE -->
+              <div class="impact-card-front">
+                <img src="images/logo.png" alt="Logo" class="impact-logo">
+                <h3>Community Led Health Initiatives</h3>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="impact-card-back">
+                <ul class="impact-list">
+                  <li>Local voices leading</li>
+                  <li>Community‑driven programs</li>
+                  <li>Strength‑based planning</li>
+                  <li>Shared health decisions</li>
+                  <li>Sustainable outcomes built</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================================
+                  IMPACT CARD 3 — HOLISTIC WELLNESS SUPPORT
+              ===================================================== -->
+          <div class="impact-card">
+            <div class="impact-card-inner">
+              <!-- FRONT FACE -->
+              <div class="impact-card-front">
+                <img src="images/logo.png" alt="Logo" class="impact-logo" />
+                <h3>Holistic Wellness Support</h3>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="impact-card-back">
+                <ul class="impact-list">
+                  <li>Mind‑body balance</li>
+                  <li>Whole‑person care</li>
+                  <li>Emotional wellbeing focus</li>
+                  <li>Strengthening daily life</li>
+                  <li>Spirit‑centered healing</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================================
+                  IMPACT CARD 4 — MENTAL HEALTH & WELLBEING
+              ===================================================== -->
+          <div class="impact-card">
+            <div class="impact-card-inner">
+              <!-- FRONT FACE -->
+              <div class="impact-card-front">
+                <img src="images/logo.png" alt="Logo" class="impact-logo">
+                <h3>Mental Health & Wellbeing</h3>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="impact-card-back">
+                <ul class="impact-list">
+                  <li>Holistic healing support</li>
+                  <li>Trauma-informed care</li>
+                  <li>Connection to culture</li>
+                  <li>Safe yarning spaces</li>
+                  <li>Emotional wellbeing focus</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================================
+                  IMPACT CARD 5 — HEALTH EDUCATION & AWARENESS
+              ===================================================== -->
+          <div class="impact-card">
+            <div class="impact-card-inner">
+              <!-- FRONT FACE -->
+              <div class="impact-card-front">
+                <img src="images/logo.png" alt="Logo" class="impact-logo">
+                <h3>Health Education & Awareness</h3>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="impact-card-back">
+                <ul class="impact-list">
+                  <li>Accessible health knowledge</li>
+                  <li>Prevention-focused programs</li>
+                  <li>Workshops and outreach</li>
+                  <li>Youth engagement initiatives</li>
+                  <li>Empowering informed choices</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================================
+                  IMPACT CARD 6 — ACCESS TO INDIGENOUS PRACTITIONERS
+              ===================================================== -->
+          <div class="impact-card">
+            <div class="impact-card-inner">
+              <!-- FRONT FACE -->
+              <div class="impact-card-front">
+                <img src="images/logo.png" alt="Logo" class="impact-logo">
+                <h3>Access to Indigenous Practitioners</h3>
+              </div>
+
+              <!-- BACK FACE -->
+              <div class="impact-card-back">
+                <ul class="impact-list">
+                  <li>Connect with Indigenous doctors</li>
+                  <li>Improved cultural understanding</li>
+                  <li>Stronger patient trust</li>
+                  <li>Continuity of care</li>
+                  <li>Community representation</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end .impact-grid -->
+      </section>
+      <!-- =========================================================
+              HEALTH INSIGHTS SECTION
+              - Displays featured article + four supporting articles
+              - Uses two‑column layout: large feature + grid of cards
+          ========================================================= -->
+      <section id="insights">
+        <div class="insights-container">
+          <!-- SECTION HEADER -->
+          <div class="insights-header">
+            <h2>Health Insights</h2>
+          </div>
+
+          <!-- MAIN LAYOUT WRAPPER -->
+          <div class="insights-layout">
+            <!-- ================================================
+                    FEATURED ARTICLE (Left Column)
+                    - Large hero-style article with image + title
+                ================================================= -->
+            <div class="insights-feature">
+              <img src="images/flower.png" class="insight-image" alt="Flower representing bush medicine">
+              <p class="date">Jan 10, 2024 • Announcement</p>
+
+              <h2 class="insight-title">
+                Traditional Bush Medicine and Modern Clinical Health Practices
+              </h2>
+            </div>
+
+            <!-- ================================================
+                    SUPPORTING ARTICLES GRID (Right Column)
+                    - Four smaller article cards
+                ================================================= -->
+            <div class="insights-grid">
+              <!-- Card 1 -->
+              <article class="insight-card">
+                <img src="images/sunset.png" alt="Sunset landscape representing closing the gap">
+                <p class="date">Jan 13, 2024 • Tutorials</p>
+                <h2>Understanding the Importance of Closing the Health Gap</h2>
+              </article>
+
+              <!-- Card 2 -->
+              <article class="insight-card">
+                <img src="images/nutrition.png" alt="Healthy food and nutrition">
+                <p class="date">Feb 13, 2024 • Informative</p>
+                <h2>
+                  Nutrition Tips for Stronger and Healthier Indigenous Families
+                </h2>
+              </article>
+
+              <!-- Card 3 -->
+              <article class="insight-card">
+                <img src="images/painting.png" alt="Aboriginal artwork symbolising community programs">
+                <p class="date">Mar 13, 2024 • Informative</p>
+                <h2>
+                  Celebrating Success in Community Led Health Advocacy Programs
+                </h2>
+              </article>
+
+              <!-- Card 4 -->
+              <article class="insight-card">
+                <img src="images/group.png" alt="Group of young people representing wellbeing">
+                <p class="date">Feb 24, 2024 • Announcement</p>
+                <h2>Mental Wellbeing Strategies for Our Local Youth Today</h2>
+              </article>
+            </div>
+            <!-- end .insights-grid -->
+          </div>
+          <!-- end .insights-layout -->
+        </div>
+      </section>
+
+      <!-- =========================================================
+              COMMUNITY TESTIMONIALS SECTION
+              - Displays three community voices with quotes + portraits
+              - Reinforces trust, authenticity, and lived experience
+          ========================================================= -->
+      <section id="community">
+        <div class="community-container">
+          <!-- SECTION TITLE -->
+          <h2 class="community-title">Community Voices</h2>
+
+          <!-- TESTIMONIAL GRID -->
+          <div class="community-grid">
+            <!-- Testimonial 1 -->
+            <div class="testimonial">
+              <p class="quote">
+                "Yurrawa Health Connect has transformed my life by providing
+                care that truly understands my culture."
+              </p>
+              <img src="images/portrait-2.png" alt="Portrait of Sarah Williams" class="testimonial-image">
+              <h3 class="testimonial-name">Sarah Williams</h3>
+              <p class="testimonial-role">Community Elder Member</p>
+            </div>
+
+            <!-- Testimonial 2 -->
+            <div class="testimonial">
+              <div class="testimonial-line"></div>
+              <p class="quote">
+                "I finally feel heard and respected by healthcare professionals
+                who understand our deep connection to Country."
+              </p>
+              <img src="images/portrait-3.png" alt="Portrait of Linda Thompson" class="testimonial-image">
+              <h3 class="testimonial-name">Linda Thompson</h3>
+              <p class="testimonial-role">Mother</p>
+            </div>
+
+            <!-- Testimonial 3 -->
+            <div class="testimonial">
+              <div class="testimonial-line"></div>
+              <p class="quote">
+                "The support I received from Kevin Brown and his team was
+                professional, respectful, and made a huge difference."
+              </p>
+              <img src="images/portrait-4.png" alt="Portrait of David Walker" class="testimonial-image">
+              <h3 class="testimonial-name">David Walker</h3>
+              <p class="testimonial-role">Local Resident</p>
+            </div>
+          </div>
+          <!-- end .community-grid -->
+        </div>
+      </section>
+
+      <!-- =========================================================
+              LOCATION SECTION
+              - Displays physical address + embedded Google Map
+              - Map uses CSS width for validation compliance
+          ========================================================= -->
+      <section id="location">
+        <div class="location-container">
+          <!-- SECTION HEADING -->
+          <h2>Find Us</h2>
+
+          <!-- ADDRESS BLOCK -->
+          <p class="location-address">
+            Yurrawa Health Connect<br>
+            123 Community Way, Sydney NSW 2000, Australia
+          </p>
+
+          <!-- RESPONSIVE MAP WRAPPER -->
+          <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps?q=Sydney%20NSW%202000%20Australia&output=embed" width="600"
+              height="400" style="border: 0; width: 100%" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+          FOOTER
+          - Displays contact details and copyright notice
+          - Appears consistently across all pages
+      ========================================================= -->
+      <footer class="site-footer">
+        <!-- CONTACT INFORMATION -->
+        <div class="footer-contact">
+          <!-- PHONE NUMBER -->
+          <span class="footer-phone">
+            Phone: <a href="tel:0490853416">0490 853 416</a>
+          </span>
+
+          <span class="footer-separator">|</span>
+
+          <!-- EMAIL ADDRESS -->
+          <span class="footer-email">
+            Email:
+            <a href="mailto:brownkevin113@gmail.com">brownkevin113@gmail.com</a>
+          </span>
+        </div>
+
+        <!-- COPYRIGHT + AUTHORSHIP -->
+        <div class="footer-copy">
+          &copy; 2026 Yurrawa Health Connect. All rights reserved. Owned and
+          developed by Kevin Brown.
+        </div>
+      </footer>
+
+      <!-- =========================================================
+          JAVASCRIPT
+          - Handles mobile menu behaviour
+          - Closes menu when a link is clicked
+      ========================================================= -->
+      <script src="js/menu.js"></script>
+    </main>
+  </body>
+
+</html>
